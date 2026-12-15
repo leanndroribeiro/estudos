@@ -1,5 +1,5 @@
 {
- "name": "Jarvis · TJTO 2027",
+ "name": "Jarvis",
  "short_name": "Jarvis",
  "lang": "pt-BR",
  "start_url": "./index.html#/inicio",
@@ -7,7 +7,7 @@
  "display": "standalone",
  "background_color": "#0c081d",
  "theme_color": "#0c081d",
- "description": "Ambiente de estudos TJTO 2027",
+ "description": "Jarvis: ambiente de estudos para concursos",
  "icons": [
   {
    "src": "icone-192.png",
