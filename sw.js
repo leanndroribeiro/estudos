@@ -1,6 +1,6 @@
 // Jarvis TJTO: guarda o site no aparelho para abrir sem internet
-    const CACHE = 'jarvis-20261215220042';
-    const ARQS = ['./', './index.html', './manifest.webmanifest', './icone-192.png', './icone-512.png'];
+    const CACHE = 'jarvis-20261216005656';
+    const ARQS = ["./", "./index.html", "./manifest.webmanifest", "./icone-192.png", "./icone-512.png", "./firebase-13.5.1.js"];
     self.addEventListener('install', e => { e.waitUntil(caches.open(CACHE).then(c => c.addAll(ARQS.map(a => new Request(a, { cache: 'reload' })))).then(() => self.skipWaiting())); });
     // versão nova ativa: as janelas do site que estão em segundo plano já recarregam na versão nova
     self.addEventListener('activate', e => { e.waitUntil(caches.keys().then(ks => Promise.all(ks.filter(k => k !== CACHE).map(k => caches.delete(k))))
